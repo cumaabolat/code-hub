@@ -104,7 +104,7 @@ Make sure you have the following tools installed on your machine:
     mvn spring-boot:run
 4. **Access the Application:**
     
-    When you successfully run the spring application, go to http://localhost:5000  (A spring application usually runs on 8080. However, since AWS Elastic Beanstalk uses apache and apaches listens to port 5000/80. So I changed my application to run on port 5000. You can change it in your local envrionment by opening `application.properties` and deleting the line `server.port=5000`)
+    When you successfully run the spring application, go to http://localhost:5000  (A spring application usually runs on 8080. However, since AWS Elastic Beanstalk uses apache and apaches listens to port 5000/80. So I changed my application to run on port 5000. You can change it in your local environment by opening `application.properties` and deleting the line `server.port=5000`)
     
     
     Feel free to customize it further or add any additional details based on your specific setup.
