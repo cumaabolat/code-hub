@@ -1,6 +1,6 @@
 # Code Hub
 
-[![GitHub license](https://img.shields.io/github/license/CumaBolat/code-hub)](License)
+[![GitHub license](https://img.shields.io/github/license/CumaBolat/code-hub)](LICENSE)
 
 
 Welcome to Code Hub! 🚀 This repository serves as my digital playground as I embark on a journey of exploration and innovation while seeking new opportunities. Here, you'll find a collection of my past projects alongside exciting new endeavors. Additionally, I'll be sharing my insights, notes, and recommendations from the vast world of software development.
@@ -195,7 +195,7 @@ OnlineIDE is a web-based Integrated Development Environment (IDE) that allows yo
 #### Future Plans for OnlineIDE
 - Will add tests.
 - Will add multiple languages options.
-- Pay off some technichal debt.
+- Pay off some technical debt.
 - Improve the frontend.
 - See what happens..
 
